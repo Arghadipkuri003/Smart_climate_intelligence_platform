@@ -1,0 +1,1 @@
+# Smart_climate_intelligence_platform
